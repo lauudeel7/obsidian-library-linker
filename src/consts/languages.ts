@@ -26,6 +26,7 @@ export const LOCALES = [
 export const LANGUAGE_CODES = [
   'B',
   'C',
+  'CAT',
   'CW',
   'D',
   'E',

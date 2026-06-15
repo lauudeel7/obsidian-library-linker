@@ -18,6 +18,15 @@
     "isRTL": false
   },
   {
+    "code": "CAT",
+    "locale": "ca",
+    "vernacular": "Català",
+    "script": "ROMAN",
+    "name": "Catalan",
+    "isSignLanguage": false,
+    "isRTL": false
+  },
+  {
     "code": "D",
     "locale": "da",
     "vernacular": "Dansk",
